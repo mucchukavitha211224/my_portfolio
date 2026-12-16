@@ -16,9 +16,9 @@ I am a 4th-year B.Tech student specializing in Data Science. I am interested in 
 
 - **Programming:** Python, Java, C, C++
 - **AI & Machine Learning:** Machine Learning, Generative AI, Prompt Engineering
-- **Web Development:** HTML, CSS, JavaScript, Flask
-- **Tools:** Git, GitHub, VS Code
-- **Data & APIs:** Pandas, NumPy, REST APIs, JSON
+- **Web Development:** HTML, CSS
+- **Tools:** Git, GitHub
+- **Data & APIs:** Pandas, NumPy 
 
 ## 🚀 Projects
 
@@ -38,7 +38,7 @@ A machine learning project that identifies potentially malicious URLs using URL-
 - IBM AI Fundamentals
 - Deloitte Data Analytics Job Simulation
 - Tata GenAI-Powered Data Analytics Job Simulation
-- Vertex AI Prompt Design
+  
 
 ## 🌐 Portfolio Website
 
